@@ -1,0 +1,271 @@
+:root {
+    --profile-highlight: #9F2B68;
+}
+
+body {
+    background-image: url("https://github.com/Daniel-devloper/Heart-Link-Assets/blob/main/light_web_background.png?raw=true");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    /* justify-content: space-between; */
+    flex-direction: column;
+}
+
+.HomeDiv1 .bodycontent {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    gap: 80px;
+    margin: auto 0;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    width: 100%;
+    height: 80px;
+    background-color: rgba(224, 191, 184, 0.3);
+    box-sizing: border-box;
+}
+
+.top-bar .name {
+    display: flex;
+
+}
+
+.top-bar .name img {
+    width: 80px;
+    height: 80px;
+    align-items: center;
+}
+
+.top-bar .name .company {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+    margin: auto;
+
+    font-family: "Lobster Two", cursive;
+    font-weight: 700;
+    color: #DE3163;
+
+
+}
+
+.HomeDiv1 .top-bar .menu {
+    display: flex;
+    gap: 35px;
+    align-items: center;
+}
+
+.HomeDiv1 .top-bar .menu .menu-name {
+    display: flex;
+    gap: 20px;
+    font-size: 15px;
+}
+
+.HomeDiv1 .top-bar .menu .menu-name p {
+    font-weight: 700;
+}
+
+.HomeDiv1 .top-bar .menu .authentication {
+    display: flex;
+    gap: 20px;
+}
+
+.HomeDiv1 .top-bar .menu .authentication .login,
+.HomeDiv1 .top-bar .menu .authentication .signup {
+    width: 100px;
+    height: 45px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 15px;
+
+}
+
+.HomeDiv1 .top-bar .menu .authentication .login:hover,
+.HomeDiv1 .top-bar .menu .authentication .signup:hover {
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.HomeDiv1 .top-bar .menu .authentication .login {
+
+    border: 1px solid rgb(227, 11, 92);
+    color: rgb(227, 11, 92);
+}
+
+.HomeDiv1 .top-bar .menu .authentication .signup {
+    background-color: rgba(227, 11, 92, 0.9);
+
+    border: none;
+    color: white;
+
+
+}
+
+.HomeDiv1 .mid {
+    display: flex;
+    align-items: center;
+    margin: auto 0;
+    justify-content: space-around;
+    text-align: center;
+
+
+}
+
+.HomeDiv1 .mid .mid-div1 {
+    /* margin: auto; */
+    font-family: "Caveat", cursive;
+    margin: 0;
+}
+
+.HomeDiv1 .mid .mid-div1 .line1 {
+    font-size: 90px;
+    font-weight: 700;
+
+
+    margin: 0;
+}
+
+.HomeDiv1 .mid .mid-div1 .line1 span {
+
+    color: #800080;
+
+}
+
+.HomeDiv1 .mid .mid-div1 .line2 {
+    font-size: 30px;
+    margin: 0;
+}
+
+
+
+.HomeDiv1 .buttom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    gap: 15px;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.HomeDiv1 .buttom .feature {
+    width: 200px;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: auto;
+
+    justify-content: center;
+}
+
+.HomeDiv1 .buttom .feature img {
+    width: 100px;
+    height: auto;
+    margin: 0;
+
+}
+
+.HomeDiv1 .buttom .feature .short {
+    font-size: 20px;
+    margin: 10px;
+    font-weight: 700;
+}
+
+.HomeDiv1 .buttom .feature .define {
+    font-size: 10px;
+}
+
+.HomeDiv1 .buttom .feature p {
+    margin: 0;
+
+}
+
+.HomeDiv1 .buttom .feature {
+    padding: 10px;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    background-color: rgba(216, 191, 216, 0.7);
+}
+
+
+.close:hover {
+    background-color: red;
+    color: black;
+
+    text-align: center;
+
+
+}
+
+.login-popup,
+.signup-popup {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.login-popup h2,
+.signup-popup h2 {
+    margin: 0;
+    text-align: center;
+}
+
+.login-popup .get-input,
+.signup-popup .get-input {
+    padding: 20px 0;
+    margin: auto;
+    align-items: center;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+
+.login-popup input,
+.signup-popup input {
+    width: 200px;
+    height: 35px;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.3);
+}
+
+.login-popup .btn,
+.signup-popup .btn {
+    margin: auto;
+}
+
+.login-popup .btn button,
+.signup-popup .btn button {
+    width: 100px;
+    height: 45px;
+    font-size: 15px;
+    border: none;
+    background: linear-gradient(90deg, #E37383 25%, #FA8072 50%, #E0115F 100%);
+
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.3);
+    font-weight: 700;
+    border-radius: 10px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
