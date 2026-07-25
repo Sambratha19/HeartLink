@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:8080/auth",
+  baseURL: "https://heartlinkbackend.onrender.com/auth",
 });
 
 API.interceptors.request.use((req) => {

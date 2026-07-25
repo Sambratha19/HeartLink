@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const BASE_URL = "http://localhost:8080/message";
+const BASE_URL = "https://heartlinkbackend.onrender.com/message";
 
 export const getChatMessages = async (
     senderId,
