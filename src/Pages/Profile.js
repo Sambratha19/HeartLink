@@ -131,7 +131,7 @@ function Profile() {
     if (loading) return <p>Loading....</p>
 
 
-
+    console.log("Avatar:", user?.avatar);
 
 
     return (
