@@ -26,7 +26,7 @@ function Profile() {
 
 
     const defaultAvatar = "https://github.com/Daniel-devloper/Heart-Link-Assets/blob/main/profile.png?raw=true";
-    const profileImage= useState(null);
+    const [profileImage, setProfileImage] = useState(null);
     const [showAvatarPage, setShowAvatarPage] = useState(false);
 
 
