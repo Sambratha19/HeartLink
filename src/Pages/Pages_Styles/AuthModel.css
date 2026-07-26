@@ -1,4 +1,4 @@
-.popup {
+.popup{
   position: fixed;
   top: 0;
   left: 0;
@@ -45,4 +45,18 @@
   border: none;
   font-size: 18px;
   cursor: pointer;
+}
+
+.forgotPass{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.forgotPass button{
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
 }

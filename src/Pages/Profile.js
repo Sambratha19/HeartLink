@@ -28,7 +28,7 @@ function Profile() {
     const defaultAvatar = "https://github.com/Daniel-devloper/Heart-Link-Assets/blob/main/profile.png?raw=true";
     const [profileImage, setProfileImage] = useState(null);
     const [showAvatarPage, setShowAvatarPage] = useState(false);
-
+    
 
     const [user, setUser] = useState(null);
     const [bio, setBio] = useState(user?.bio || "");
@@ -215,6 +215,7 @@ function Profile() {
                                                 onAvatarUpdate={
                                                     (newAvatar) => {
                                                         setUser(prev => ({ ...prev, avatar: newAvatar }))
+                                                        setProfileImage(newAvatar);
                                                     }} />
                                             <button onClick={() => setShowAvatarPage(false)}>
                                                 Close

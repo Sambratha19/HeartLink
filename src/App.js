@@ -6,6 +6,7 @@ import HomePage from './Pages/home';
 import ChatLog from './Pages/ChatLog';
 import Profile from './Pages/Profile';
 import ProtectedRoute from './Pages/ProtectRoute';
+
 function App() {
   return (
     <Router>
@@ -25,6 +26,8 @@ function App() {
                 <Profile />
                 </ProtectedRoute>
               } />
+
+              
             </Routes>
 
           </div>
