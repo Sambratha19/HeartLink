@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import HomePage from './Pages/home';
 import ChatLog from './Pages/ChatLog';
 import Profile from './Pages/Profile';
+import ProtectedRoute from './Pages/ProtectRoute';
 function App() {
   return (
     <Router>
@@ -14,8 +15,16 @@ function App() {
 
             <Routes>
               <Route path="/" element={<HomePage />} />
-              <Route path="/chat" element={<ChatLog />} />
-              <Route path="/profile" element={<Profile />} />
+              <Route path="/chat" element={
+                <ProtectedRoute>
+                  <ChatLog />
+                </ProtectedRoute>
+              } />
+              <Route path="/profile" element={
+                <ProtectedRoute>
+                <Profile />
+                </ProtectedRoute>
+              } />
             </Routes>
 
           </div>

@@ -45,18 +45,19 @@
 
 }
 .chat-container .right .profile-icon {
-     display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    width: fit-content;      /* Auto width */
-    padding: 8px 16px;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
 }
 
+
 .chat-container .right .invite {
-    display: flex;
+    display: inline-flex;
     gap: 20px;
     color: #DC143C;
-    width: 200px;
+    width: fit-content;
     height: 60px;
     background-color: rgb(255, 105, 180, 0.7);
     padding: 5px 20px;
