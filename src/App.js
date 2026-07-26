@@ -6,7 +6,7 @@ import HomePage from './Pages/home';
 import ChatLog from './Pages/ChatLog';
 import Profile from './Pages/Profile';
 import ProtectedRoute from './Pages/ProtectRoute';
-
+import ResetPassword from './Pages/ResetPass';
 function App() {
   return (
     <Router>
@@ -24,6 +24,12 @@ function App() {
               <Route path="/profile" element={
                 <ProtectedRoute>
                 <Profile />
+                </ProtectedRoute>
+              } />
+
+              <Route path="/reset-password" element={
+                <ProtectedRoute>
+                <ResetPassword />
                 </ProtectedRoute>
               } />
 

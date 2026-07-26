@@ -15,7 +15,7 @@ export default function ForgotPassword({ close }) {
             }
         );
         alert("Password reset link sent to your email.");
-
+        close();
 
 
     };
