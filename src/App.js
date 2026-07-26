@@ -28,9 +28,9 @@ function App() {
               } />
 
               <Route path="/reset-password" element={
-                <ProtectedRoute>
+                // <ProtectedRoute>
                 <ResetPassword />
-                </ProtectedRoute>
+                // </ProtectedRoute>
               } />
 
               
